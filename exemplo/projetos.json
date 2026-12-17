@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Indigo table runner",
+    "technique": "weaving",
+    "materials": [
+      "cotton yarn",
+      "indigo dye",
+      "wooden beads"
+    ],
+    "hours": 14,
+    "difficulty": 3,
+    "waste": 8,
+    "inspiration": "river stripes"
+  },
+  {
+    "name": "Clay herb pots",
+    "technique": "ceramics",
+    "materials": [
+      "clay",
+      "glaze",
+      "cork"
+    ],
+    "hours": 9,
+    "difficulty": 2,
+    "waste": 12,
+    "inspiration": "kitchen garden"
+  },
+  {
+    "name": "Patchwork tote",
+    "technique": "sewing",
+    "materials": [
+      "linen scraps",
+      "cotton yarn",
+      "leather strap"
+    ],
+    "hours": 6,
+    "difficulty": 2,
+    "waste": 4,
+    "inspiration": "market awnings"
+  },
+  {
+    "name": "Carved cedar box",
+    "technique": "woodwork",
+    "materials": [
+      "cedar",
+      "beeswax",
+      "brass hinge"
+    ],
+    "hours": 22,
+    "difficulty": 4,
+    "waste": 18,
+    "inspiration": "old recipe cards"
+  },
+  {
+    "name": "Braided wall hanging",
+    "technique": "macrame",
+    "materials": [
+      "cotton yarn",
+      "driftwood"
+    ],
+    "hours": 5,
+    "difficulty": 1,
+    "waste": 3,
+    "inspiration": "fishing nets"
+  }
+]
